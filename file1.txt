@@ -2,4 +2,5 @@
     key:"value",
     edad: 38,
     nombre: "Isaac";
+    monto: 1000000
 }
