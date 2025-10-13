@@ -2,4 +2,6 @@
     key:"value",
     edad: 38,
     nombre: "Isaac";
+    monto: 1000
+    plazo credito: 96
 }
