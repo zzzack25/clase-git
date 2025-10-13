@@ -6,9 +6,66 @@
     <title>Banco de HCHP</title>
 </head>
 <body>
-    <h1>Bienvenido al banco Isaac</h1>
-    <h2>clientes</h2>
-    <h2>Cuenta</h2>
-    <h2>Seguridad</h2>
-</body>
+    <main class="card" role="main">
+      <h1>Selector aleatorio de 7 nombres</h1>
+      <p>Introduce 7 nombres (puedes dejar algunos vacíos). Pulsa <strong>Elegir</strong> para mostrar uno al azar.</p>
+
+      <form id="namesForm" onsubmit="return false;" aria-label="Formulario de nombres">
+        <div class="grid" id="inputs">
+          <div>
+            <label for="name1">Nombre 1</label>
+            <input value="Natalia" id="name1" type="text" />
+          </div>
+          <div>
+            <label for="name2">Nombre 2</label>
+            <input value="Jamil" id="name2" type="text" />
+          </div>
+          <div>
+            <label for="name3">Nombre 3</label>
+            <input value="Valentina" id="name3" type="text" />
+          </div>
+          <div>
+            <label for="name4">Nombre 4</label>
+            <input value="Fiorella" id="name4" type="text"  />
+          </div>
+          <div>
+            <label for="name5">Nombre 5</label>
+            <input value="Brandon" id="name5" type="text" />
+          </div>
+          <div>
+            <label for="name6">Nombre 6</label>
+            <input value="Isaac" id="name6" type="text" />
+          </div>
+          <div class="full">
+            <label for="name7">Nombre 7</label>
+            <input value="Stanley"  id="name7" type="text"/>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:.5rem;margin-top:.75rem;align-items:center">
+          <button id="pickBtn" type="button">Elegir</button>
+          <button id="resetBtn" type="button" style="background:#e2e8f0;color:#0b1220">Limpiar</button>
+          <div style="margin-left:auto;color:#475569">Nombres válidos: <span id="count">0</span>/7</div>
+        </div>
+
+        <div id="result" class="result" role="status" aria-live="polite" hidden>
+          
+        </div>
+        
+          <!-- Historial de salidas -->
+          <section id="history" style="margin-top:1rem">
+            <h2 style="font-size:1rem;margin:.5rem 0 .4rem">Historial de nombres elegidos</h2>
+            <div style="display:flex;gap:.5rem;align-items:center;margin-bottom:.5rem">
+              <small style="color:#64748b">Los nombres elegidos aparecerán aquí en orden (más recientes arriba).</small>
+              <button id="clearHistoryBtn" type="button" style="margin-left:auto;background:#f8fafc;color:#0b1220;border:1px solid #e2e8f0;padding:.35rem .6rem;border-radius:6px">Limpiar historial</button>
+            </div>
+            <ul id="historyList" style="list-style:none;padding:0;margin:0;max-height:160px;overflow:auto;border-radius:6px;border:1px solid #eef2ff;background:#fff;">
+              <!-- items appended aquí -->
+            </ul>
+          </section>
+      </form>
+
+      
+    </main>
+
 </html>
